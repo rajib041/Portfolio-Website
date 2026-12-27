@@ -1,4 +1,4 @@
-# Rajib Gupta’s portfolio
+# My portfolio
 
 React and Vite render a single scrolling page. Express handles the contact form and serves the production build. Both run on the same public URL.
 
