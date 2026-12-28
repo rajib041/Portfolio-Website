@@ -88,18 +88,18 @@ export const certificates = [
     title: 'MERN Full Stack Development With Project Virtual Internship',
     issuer: 'EduSkills Foundation',
     date: 'August 2026',
-    url: ''
+    url: 'https://certificate.eduskillsfoundation.org/verify/4b428e581f2fef9c82e1/4b428e581f2fef9c82e1'
   },
   {
     title: 'Programming in Java',
     issuer: 'NPTEL',
     date: 'April 2025',
-    url: ''
+    url: 'https://archive.nptel.ac.in/content/noc/NOC25/SEM1/Ecertificates/106/noc25-cs57/Course/NPTEL25CS57S114950163504431554.pdf'
   },
   {
-    title: 'AI-ML Virtual Internship',
+    title: 'Gen AI Virtual Internship',
     issuer: 'EduSkills Foundation',
-    date: 'December 2025',
-    url: ''
+    date: 'March 2026',
+    url: 'https://certificate.eduskillsfoundation.org/verify/4dce881935b5cfe7bc46/4dce881935b5cfe7bc46'
   }
 ]
